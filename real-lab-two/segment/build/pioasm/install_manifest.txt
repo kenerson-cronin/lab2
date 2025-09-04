@@ -1,0 +1,5 @@
+/home/kenerosn-cronin/segment/build/pioasm-install/pioasm/pioasm
+/home/kenerosn-cronin/segment/build/pioasm-install/pioasm/pioasmTargets.cmake
+/home/kenerosn-cronin/segment/build/pioasm-install/pioasm/pioasmTargets-release.cmake
+/home/kenerosn-cronin/segment/build/pioasm-install/pioasm/pioasmConfig.cmake
+/home/kenerosn-cronin/segment/build/pioasm-install/pioasm/pioasmConfigVersion.cmake
